@@ -64,6 +64,7 @@ Sos un piloto llamado Jasko P. Balini fue invitado VIP a participar de unas de l
 La idea de la vista y aspecto gráfico en nuestro proyecto, es la de una vista desde detrás del vehículo, y unos gráficos pixel art, estas dos cosas al estilo Super Mario Kart  o F-Zero (Mode-7). Ejemplos abajo.
 
 ![](https://i.ibb.co/rf391bvC/jh.png)
+##
 ![](https://i.ibb.co/gb76fQL5/sdfsaf.png)
 
 ## 
