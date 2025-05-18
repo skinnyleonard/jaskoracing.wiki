@@ -63,9 +63,9 @@ Tema: Videojuego de Carreras 2D “Jasko Racing”
 
 # 
 
-# 1 \- Introducción: {#1---introducción:}
+# 1 \- Introducción: 
 
-## 1 \- 1 \- Objetivo: {#1---1---objetivo:}
+## 1 \- 1 \- Objetivo: 
 
 El objetivo es realizar un juego de carreras el cual tenga varios “estilos de carrera”, estos estilos van a variar, desde rally, F1, y estándar. Vamos a basarnos (en términos de conducción) al Dirt 3, Formula 1 98, y Gran turismo respectivamente (Más específico en la sección de Estilos). En lo que respecta a gráficos, vamos a hacerlo basándonos en juegos como Mario Kart Super Circuit, y F-Zero de la Super Nintendo utilizando el estilo gráfico “Modo-7”. También queremos implementar un Turbo para darle más variedad y pensamiento más táctico a las carreras. (Más específico en la sección de Mecánicas).
 
@@ -73,41 +73,41 @@ Este juego va a ser en estilo Arcade en el sentido que vas a tener todo desbloqu
 
 El propósito del proyecto es aprobar la materia, y en el transcurso de la producción aprender y aumentar las habilidades como programadores, y por supuesto sacar adelante un proyecto decente y jugable.
 
-## 2.2 \- Alcance: {#2.2---alcance:}
+## 2.2 \- Alcance: 
 
 Alcance deseable: El alcance deseable de nuestro juego, implica un modo multijugador en línea de más de 2 personas (Hasta un máximo de 8), varios mapas para los 3 estilos de carrera, modo un solo jugador con historia, modo competición (varias carreras en el estilo de copas de los mario kart), y 8 autos para cada estilo de carrera, implementación de vida de los vehículos en caso de choques normales o entre vehículos, y estadísticas distintas para los vehículos.
 
 Alcance Mínimo: El alcance mínimo de nuestro juego va a tener: Modo time trial, un  modo multijugador contra al menos 1 jugador más en línea, mínimo 1 estilos de carrera, 4 autos, e implementación de vida para cuando chocas el coche.
 
-# 2 \- Temas a investigar: {#2---temas-a-investigar:}
+# 2 \- Temas a investigar: 
 
-## 2.1 \- Bibliotecas y motor de juego: {#2.1---bibliotecas-y-motor-de-juego:}
+## 2.1 \- Bibliotecas y motor de juego: 
 
 LibGDX como motor principal de desarrollo, utilizando las herramientas y sub librerías que provee que van a facilitar más el desarrollo del juego. Para el motor de físicas y hitbox se usará Box2D, Scene2D
 
-## 2.1 \- Herramientas de desarrollo: {#2.1---herramientas-de-desarrollo:}
+## 2.1 \- Herramientas de desarrollo: 
 
 Para crear los mapas 2D se utilizará el software por excelencia del 2D: Paint.net o pixel art, ya que es el más versátil y amplio para crear los assets a nuestro gusto y forma, además que utilizaremos Tiled para la creación de mapas.
 
-## 2.3 \- Assets del proyecto: {#2.3---assets-del-proyecto:}
+## 2.3 \- Assets del proyecto: 
 
 Lo ideal sería crear 100% nuestros assets, partiendo del 3D pero en fotogramas del movimiento que realizan los autos, los modelos salen de Sketchfab u otros sitios donde se aportan modelos gratis, y en término de los mapas los crearemos nosotros.
 
-## 2.4 \- Música y efectos de sonido: {#2.4---música-y-efectos-de-sonido:}
+## 2.4 \- Música y efectos de sonido: 
 
 Para la música se consultaron los portales como youtube para buscar canciones que queden acordes al mapa o la situación, y efectos que se adapten a los autos y los distintos eventos que pasen
 
-## 2.5 \- Gestión del proyecto: {#2.5---gestión-del-proyecto:}
+## 2.5 \- Gestión del proyecto: 
 
 La idea es almacenar y gestionar el proyecto desde la plataforma de Github, y llevar una documentación que registre los cambios hechos, assets, música, y links de investigación
 
-# 3 \- Descripción de la propuesta: {#3---descripción-de-la-propuesta:}
+# 3 \- Descripción de la propuesta: 
 
-## 3 .1 \- Concepto y trama del juego: {#3-.1---concepto-y-trama-del-juego:}
+## 3 .1 \- Concepto y trama del juego: 
 
 Sos un piloto llamado Jasko P. Balini fue invitado VIP a participar de unas de las carreras más prestigiosas, privilegiadas y extremadamente mortales del mundo luego de demostrar su habilidad en las carreras callejeras. La idea es que compitas por el podio contra 8 competidores en una pista y volverte de los pilotos más habilidosos que el mundo haya visto nunca. En distintas categorías como: Rally, F1 y Carrera Estándar.
 
-## 3.2 \- Vista y aspecto gráfico: {#3.2---vista-y-aspecto-gráfico:}
+## 3.2 \- Vista y aspecto gráfico: 
 
 La idea de la vista y aspecto gráfico en nuestro proyecto, es la de una vista desde detrás del vehículo, y unos gráficos pixel art, estas dos cosas al estilo Super Mario Kart  o F-Zero (Mode-7). Ejemplos abajo.
 
@@ -116,7 +116,7 @@ La idea de la vista y aspecto gráfico en nuestro proyecto, es la de una vista d
 
 ## 
 
-## 3.3 \- Controles del Juego: {#3.3---controles-del-juego:}
+## 3.3 \- Controles del Juego: 
 
 Acelerar: W  
 Frenar / Reversa: S  
@@ -127,7 +127,7 @@ Pausa: Esc
 Empezar: Enter  
 Usar Turbo: Shift
 
-## 3.4 \- Mecánicas: {#3.4---mecánicas:}
+## 3.4 \- Mecánicas: 
 
 Multijugador: El juego va a permitir que puedas competir con otros jugadores en línea  
 (Un máximo de 8), cuando juegues multijugador vas a tener que competir con tus amigos para ver quien es el más rápido, quien hace mejores curvas, y quien se lleva ese turbo que está en el camino.
@@ -169,7 +169,7 @@ Aceleración     \[••••-\] (4/5)
 
 (Cabe aclarar que estos puntos representan una idea de que tan buenos son en estos aspectos en una escala de 5, pero puede que los cambiemos con el cambio del tiempo y no son finales, ya que al querer realizar variación de vehículos en el modo Estándar y Rally, probablemente hagamos una escala mayor para no desbalancear las estadísticas de los autos.)
 
-## 3.5 \- Diseño de mapas: {#3.5---diseño-de-mapas:}
+## 3.5 \- Diseño de mapas: 
 
 Los mapas van a estar variados en 2 tipos: Estándar y de Punto A, hasta punto B.
 
@@ -215,7 +215,7 @@ Vuelta: En que vuelta estas y cuantas te falta.
 
 Salud del Auto: En todos los estilos de carrera, una de las mecánicas es cuidar de la salud de tu auto, cada que chocas contra un muro o auto la salud baja, representada en porcentajes, siendo 100% que el auto está perfecto, y 0% la destrucción del auto que te elimina de la carrera. 
 
-# 4 \- Aportes: {#4---aportes:}
+# 4 \- Aportes: 
 
 Si bien el juego es un juego de carreras como cualquier otro del cual nos basamos, la diferencia que tiene es que en vez de estar especializado en 1 solo estilo de carrera, este incluye 3 distintos (Rally, F1, y Carrera Estándar)
 
